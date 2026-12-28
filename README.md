@@ -2,7 +2,7 @@
 
 Pilepo finds the fairest meeting point for 2 to 6 people in the Paris region from everyone’s real transit time, then suggests places nearby. Each person adds where they leave from, gets told when to go and sees when the others arrive.
 
-[Product preview](https://a-tte.fr/)
+[Product preview](https://pilepo.fr/)
 
 ## How it works
 
